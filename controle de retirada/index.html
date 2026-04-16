@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Retirada</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <p id="controle">Controle de retirada e devolução de ferramentas</p>
+    </header>
+    <main>
+        <section>
+            <p id="aluno">Nome do aluno</p>
+            <input type="text" id="alunoin">
+
+            <p id="professor">Nome do professor</p>
+            <input type="text" id="professorin">
+
+            <p id="ferramenta">Ferramenta retirada</p>
+            <input type="text" id="ferramentain">
+
+            <p id="quantidade">Quantidade</p>
+            <input type="number" id="quantidadein">
+
+            <button id="btnRegistrar">REGISTRAR RETIRADA</button>
+        </section>
+    </main>
+
+    <footer>
+        <div id="container-tabela">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aluno</th>
+                        <th>Professor</th>
+                        <th>Ferramenta</th>
+                        <th>Qtd</th>
+                        <th>Devolução (Data/Hora)</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoTabela">
+                </tbody>
+            </table>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
